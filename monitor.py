@@ -94,10 +94,19 @@ def belongs_to_tab(h4, ids, data):
 
 def extract_item(h4):
     title = norm(h4.get_text())
-    # tekst ogłoszenia: rodzic nagłówka, skrócony
-    container = h4.parent
-    body = norm(container.get_text(" ")) if container else ""
-    if body.startswith(title):
+    # tekst ogłoszenia: najbliższy przodek, który ma treść poza samym tytułem,
+    # ale nie obejmuje już innych ogłoszeń (innych <h4>)
+    container, body = None, ""
+    for anc in h4.parents:
+        if anc.name in ("body", "html"):
+            break
+        if len([h for h in anc.find_all("h4") if norm(h.get_text())]) > 1:
+            break
+        text = norm(anc.get_text(" "))
+        container, body = anc, text
+        if len(text) > len(title) + 80:
+            break
+    while title and body.startswith(title):  # tytuł bywa powtórzony w nagłówku kafelka
         body = body[len(title):].strip()
     deadline = ""
     m = re.search(
