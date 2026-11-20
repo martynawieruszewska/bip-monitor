@@ -191,8 +191,16 @@
     "bip in esic university \"the luxury code\"": {
       "title": "BIP in ESIC University \"The Luxury Code\"",
       "first_seen": "2026-11-19T15:16:31+00:00"
+    },
+    "japan in transition (jit) 2027": {
+      "title": "Japan in Transition (JiT) 2027",
+      "first_seen": "2026-11-20T14:54:13+00:00"
+    },
+    "semestr wiosenny (spring) w ipade (meksyk)": {
+      "title": "Semestr wiosenny (Spring) w IPADE (Meksyk)",
+      "first_seen": "2026-11-20T14:54:13+00:00"
     }
   },
-  "last_check": "2026-11-19T15:16:31+00:00",
+  "last_check": "2026-11-20T14:54:13+00:00",
   "mode": "fallback: wszystkie ogłoszenia na stronie"
 }
