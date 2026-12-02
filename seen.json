@@ -203,8 +203,12 @@
     "konkuk international winter school,": {
       "title": "Konkuk International Winter School,",
       "first_seen": "2026-11-27T16:09:27+00:00"
+    },
+    "kedge winter school": {
+      "title": "KEDGE Winter School",
+      "first_seen": "2026-12-02T01:14:09+00:00"
     }
   },
-  "last_check": "2026-11-30T18:23:14+00:00",
+  "last_check": "2026-12-02T01:14:09+00:00",
   "mode": "fallback: wszystkie ogłoszenia na stronie"
 }
