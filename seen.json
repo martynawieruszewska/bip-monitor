@@ -207,8 +207,16 @@
     "kedge winter school": {
       "title": "KEDGE Winter School",
       "first_seen": "2026-12-02T01:14:09+00:00"
+    },
+    "essca 2027 summer programs": {
+      "title": "ESSCA 2027 Summer programs",
+      "first_seen": "2026-12-04T14:19:53+00:00"
+    },
+    "international summer university (isu) 2027 osnabrück": {
+      "title": "International Summer University (ISU) 2027 Osnabrück",
+      "first_seen": "2026-12-04T14:19:53+00:00"
     }
   },
-  "last_check": "2026-12-03T06:15:28+00:00",
+  "last_check": "2026-12-04T14:19:53+00:00",
   "mode": "fallback: wszystkie ogłoszenia na stronie"
 }
