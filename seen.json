@@ -215,8 +215,12 @@
     "international summer university (isu) 2027 osnabrück": {
       "title": "International Summer University (ISU) 2027 Osnabrück",
       "first_seen": "2026-12-04T14:19:53+00:00"
+    },
+    "japan in transition (jit) 2027 - zamknięta": {
+      "title": "Japan in Transition (JiT) 2027 - zamknięta",
+      "first_seen": "2026-12-21T14:15:19+00:00"
     }
   },
-  "last_check": "2026-12-20T11:39:06+00:00",
+  "last_check": "2026-12-21T14:15:19+00:00",
   "mode": "fallback: wszystkie ogłoszenia na stronie"
 }
